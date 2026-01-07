@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrisisBridge | Find Help Fast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section: Application branding and tagline -->
+    <header>
+        <h1>CrisisBridge</h1>
+        <p>Connecting you to immediate support when every second counts.</p>
+    </header>
+
+    <!-- Main Navigation: Categorized emergency and support options -->
+    <main>
+        <section id="help-selection">
+            <h2>What kind of help do you need right now?</h2>
+
+            <!-- Category Buttons -->
+            <nav id="category-nav">
+                <button type="button" data-category="mental">1. Mental Health Crisis</button>
+                <button type="button" data-category="medical">2. Medical Emergency</button>
+                <button type="button" data-category="safety">3. Personal Safety / Abuse</button>
+                <button type="button" data-category="academic">4. Academic Stress</button>
+                <button type="button" data-category="helping">5. Helping Someone Else</button>
+            </nav>
+        </section>
+
+        <!-- Help Panel: Dynamic guidance section to be populated later -->
+        <section id="help-panel">
+            <!-- This section is currently empty and will display guidance based on selection -->
+        </section>
+    </main>
+
+    <!-- Footer: Legal disclaimer and service limitations -->
+    <footer>
+        <p><em>Disclaimer: CrisisBridge is an information tool and does not replace professional medical advice,
+                emergency services (like 911), or clinical mental health treatment. If you are in immediate danger,
+                please contact your local emergency number.</em></p>
+    </footer>
+
+    <!-- Link the JavaScript files -->
+    <script src="crisis-data.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
